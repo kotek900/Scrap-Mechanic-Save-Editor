@@ -2,7 +2,7 @@
 An online editor for Scrap Mechanic save files.
 
 ## Use
-Online version can be found at: https://kotek900.com/Scrap-Mechanic-Save-Editor/
+If you must, fork this repository and fix it yourself.
 
 Open a Scrap Mechanic save file (.db) with the button on the top left.
 To save the file, click the "save" button on the right to download it.
@@ -27,4 +27,8 @@ For example you can use `python3 -m http.server` or any other server software, t
 
 ## Future versions
 
-Work on the save editor is still in progress, you can contribute on [GitHub](https://github.com/kotek900/Scrap-Mechanic-Save-Editor/).
+There will be no future versions, Scrap Mechanic developers have officially embraced slop, this is one of many things they have done so very wrong. If you need to you can still fork this repository and make your own version, but it will not be updated here.
+
+<img width="1264" height="482" alt="obraz" src="https://github.com/user-attachments/assets/bd93b6c5-34a4-4ba4-b2c2-cc3ca2009687" />
+
+
